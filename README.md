@@ -50,7 +50,7 @@ TypoFit is gym and fitness business management software that helps owners and th
 
 ### 2. Baal Shakha – RSS Sangh Shakha
 
-[Google Play](https://play.google.com/store/apps/details?id=com.baalshakha) · [Website](https://baalshakha.com/
+[Google Play](https://play.google.com/store/apps/details?id=com.baalshakha) · [Website](https://baalshakha.com/)
 
 A free app for Shakha activities, learning and daily use.
 
