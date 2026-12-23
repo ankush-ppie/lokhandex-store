@@ -35,7 +35,7 @@ We build software for businesses and develop our own digital products. Our work 
 
 Our products are designed to solve practical needs across business management, learning and personal organization.
 
-### 1. TypoFit – Gym Manager
+### 1. TypoFit – Gym Management Software
 
 [Google Play](https://play.google.com/store/apps/details?id=com.typo.studio.android) · [Website](https://typofit.in/)
 
@@ -50,7 +50,7 @@ TypoFit is gym and fitness business management software that helps owners and th
 
 ### 2. Baal Shakha – RSS Sangh Shakha
 
-[Google Play](https://play.google.com/store/apps/details?id=com.baalshakha) · [Website](https://baalshakha.com/)
+[Google Play](https://play.google.com/store/apps/details?id=com.baalshakha) · [Apple Play](https://apps.apple.com/in/app/baal-shakha-rss/id6808513380) · [Website](https://baalshakha.com/)
 
 A free app for Shakha activities, learning and daily use.
 
